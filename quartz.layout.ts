@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      "Repositorio": "https://github.com/gbv/Wiki-IDB",
+      "Repositorio": "https://github.com/AltamarMx/Wiki-IDB",
     },
   }),
 }
